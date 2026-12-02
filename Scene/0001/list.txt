@@ -1,5 +1,0 @@
-Scene/0001/bga.png
-Scene/0001/bgb.png
-Scene/0001/info.json
-Sound/0000.mp3
-Sprite/latern.png
