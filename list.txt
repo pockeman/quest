@@ -1,3 +1,0 @@
-port.png
-bridge.png
-Scene/0001/info.json
