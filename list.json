@@ -1,24 +1,25 @@
 {
- "scenes": [
-   {
-     id: 1,
-     files: [
-       "Scnene/0001/bga.png",
-       "Scnene/0001/bgb.png",
-       "Scnene/0001/info.json",
-       "Sound/0000.mp3",
-       "Sound/door1.mp3",
-       "Sound/error.mp3",
-       "Sprite/latern.png"
-     ]
-   }, {
-    id: 4,
-    files: [
-       "Scnene/0004/bga.png",
-       "Scnene/0004/bgb.png",
-       "Scnene/0004/info.json",
-       "Sound/streetnight.mp3"
-    ]
-   }
- ]
+  "scenes": [
+    {
+      "id": 1,
+      "files": [
+        "Scnene/0001/bga.png",
+        "Scnene/0001/bgb.png",
+        "Scnene/0001/info.json",
+        "Sound/0000.mp3",
+        "Sound/door1.mp3",
+        "Sound/error.mp3",
+        "Sprite/latern.png"
+      ]
+    },
+    {
+      "id": 4,
+      "files": [
+        "Scnene/0004/bga.png",
+        "Scnene/0004/bgb.png",
+        "Scnene/0004/info.json",
+        "Sound/streetnight.mp3"
+      ]
+    }
+  ]
 }
