@@ -1,0 +1,3 @@
+bga.png
+bgb.png
+info.json
