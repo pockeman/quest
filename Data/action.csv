@@ -5,8 +5,8 @@ id;action|action|...
 107;goto|text 10000
 108;goto|menu text 30001
 110;goto|menu text 30004
-112;goto|heropos 1 1|scene 0002
-113;goto|heropos 1 1|scene 0003
+112;goto|heropos 1 1|scene 0005
+113;goto|heropos 1 1|scene 0005
 
 10000;menu text 30000
 10001;menu text 30002
