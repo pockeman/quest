@@ -28,7 +28,7 @@
     "size": 2.0
   },
   "id": 0,
-  "music": "0000.mp3",
+  "music": "Sound/0000.mp3",
   "name": "Menu",
   "objects": [
     {
