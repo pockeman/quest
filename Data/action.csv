@@ -1,1 +1,15 @@
+id;action|action|...
+100;goto|effect door1|heropos 20 23|scene 0004
+101;goto|effect door1|scene 0002
+102;goto|effect door1|scene 0003
+107;goto|text 10000
+108;goto|menu text 30001
+110;goto|menu text 30004
+112;goto|heropos 1 1|scene 0002
+113;goto|heropos 1 1|scene 0003
 
+10000;menu text 30000
+10001;menu text 30002
+10002;menu text 30003
+10003;flag 20 1|menu text 30004
+10004;menu text 30005
