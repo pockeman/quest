@@ -11,8 +11,7 @@
         "Sound/error.mp3",
         "Sprite/latern.png"
       ]
-    },
-    {
+    },{
       "id": 4,
       "files": [
         "Scene/0004/bga.png",
