@@ -5,10 +5,13 @@ id;action|action|...
 107;goto|text 10000
 108;goto|menu text 30001
 110;goto|menu text 30004
-112;goto|heropos 5 12|scene 0005
-113;goto|heropos 5 12|scene 0005
-116;goto|heropos 20 23|scene 0004
+112;goto|heropos 6 13|scene 0005
+113;goto|heropos 6 13|scene 0005
+114;goto|text 10005
+116;goto|heropos 16 13|scene 0004
 117;goto|heropos 0 0|scene 0006
+118;goto|text 10007
+
 
 
 10000;menu text 30000
@@ -16,3 +19,6 @@ id;action|action|...
 10002;menu text 30003
 10003;flag 20 1|menu text 30004
 10004;menu text 30005
+10005;menu text 30006
+10006;menu text 30007
+10007;menu text 30009
