@@ -1,17 +1,17 @@
 id;action|action|...
-100;goto|effect door1|heropos 20 23|scene 0004
+100;goto|effect door1|scene 0004|heropos 20 23
 101;goto|effect door1|scene 0002
 102;goto|effect door1|scene 0003
 107;goto|text 29999
 108;goto|menu text 30001
 110;goto|menu text 30004
-112;goto|heropos 6 13|scene 0005
-113;goto|heropos 6 13|scene 0005
-114;goto|menu text 30006
+112;goto|scene 0005|heropos 6 13
+113;goto|scene 0005|heropos 6 13
+114;goto|text 30006
 115;goto|menu text 30007
-116;goto|heropos 16 13|scene 0004
-117;goto|heropos 0 0|scene 0006
-118;goto|menu text 30009
+116;goto|scene 0004|heropos 16 13
+117;goto|scene 0006|heropos 0 0
+118;goto|text 30009
 
 
 
