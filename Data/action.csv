@@ -8,9 +8,10 @@ id;action|action|...
 112;goto|heropos 6 13|scene 0005
 113;goto|heropos 6 13|scene 0005
 114;goto|text 10005
+115;goto|text 10006
 116;goto|heropos 16 13|scene 0004
 117;goto|heropos 0 0|scene 0006
-118;goto|text 10007
+118;goto|text 10008
 
 
 
@@ -21,4 +22,5 @@ id;action|action|...
 10004;menu text 30005
 10005;menu text 30006
 10006;menu text 30007
-10007;menu text 30009
+10007;menu text 30008
+10008;menu text 30009
