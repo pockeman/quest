@@ -21,11 +21,11 @@
   },
   "hero": {
     "position": [
-      2,
-      2
+      11,
+      5
     ],
     "rotation": 0.0,
-    "size": 2.2
+    "size": 3.00
   },
   "id": 0,
   "music": "0000.mp3",
