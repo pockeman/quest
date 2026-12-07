@@ -4,8 +4,8 @@
     "size": 40.0
   },
   "bgb": {
-    "path": "bgb.png",
-    "size": 3.5
+    "path": "",
+    "size": 0.0
   },
   "camera": {
     "position": [
