@@ -1,5 +1,5 @@
 id;action|action|...
-100;goto|effect door1|scene 0004|heropos 20 23
+100;goto|effect door1|loadscene
 101;goto|effect door1|scene 0002
 102;goto|effect door1|scene 0003
 107;goto|text 29999
