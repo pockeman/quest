@@ -9,8 +9,8 @@ id;action|action|...
 113;goto|heropos 0 0|scene 0005
 114;goto|text 30006
 115;goto|menu text 30007
-116;
-117;
+116;goto|heropos 0 0|scene 0005
+117;goto|heropos 0 0|scene 0007
 118;goto|text 30009
 121;goto|scene 0004|heropos 16 13
 122;goto|scene 0006|heropos 6 13
