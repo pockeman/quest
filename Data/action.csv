@@ -1,6 +1,6 @@
 id;action|action|...
 100;goto|effect door1|scene load
-101;goto|effect door1|scene 0002
+101;goto|effect door1|heropos 19 23|scene 0002
 102;goto|effect door1|scene 0003
 107;goto|text 29999
 108;goto|menu text 30001
