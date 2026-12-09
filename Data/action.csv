@@ -16,7 +16,7 @@ id;action|action|...
 122;goto|scene 0006|heropos 6 13
 123;goto|menu text 30016
 124;goto|menu text 30017
-125;goto|heropos 0 0|scene 0008
+125;goto|heropos 17 13|scene 0008
 126;goto|heropos 22 22|scene 0004
 127;goto|heropos 20 22|scene 0007
 128;goto|heropos 17 0|scene 0006
