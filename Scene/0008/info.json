@@ -73,7 +73,7 @@
         0.100000001490116
       ],
       "sprite": "moth.png",
-      "spritesize": "(224, 151)"
+      "spritesize": [224, 151]
     },
     {
       "event": "",
