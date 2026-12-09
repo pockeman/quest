@@ -73,7 +73,7 @@
         0.05
       ],
       "sprite": "latern_moth.png",
-      "spritesize": [224, 151]
+      "spritesize": [114, 92]
     },
     {
       "event": "",
