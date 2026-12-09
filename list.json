@@ -47,6 +47,13 @@
         "Scene/0008/info.json",
         "Sprite/latern_moth.png"
       ]
+    },{
+      "id": 9,
+      "files": [
+        "Scene/0009/bga.png",
+        "Scene/0009/info.json",
+        "Sprite/latern_moth.png"
+      ]
     }
   ]
 }
