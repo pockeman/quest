@@ -22,7 +22,7 @@ id;action|action|...
 128;goto|heropos 0 0|scene 0006
 129;goto|menu text 30016
 130;goto|heropos 0 0|scene 0007
-131;ifflag20>goto|heropos 0 0|scene 0009
+131;ifflag21>scene 0009
 
 
 10000;menu text 30000
