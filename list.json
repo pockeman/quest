@@ -39,6 +39,13 @@
         "Scene/0007/bgb.png",
         "Scene/0007/info.json",
       ]
+    },{
+      "id": 8,
+      "files": [
+        "Scene/0008/bga_most.png",
+        "Scene/0008/bgb_most.png",
+        "Scene/0008/info.json",
+      ]
     }
   ]
 }
