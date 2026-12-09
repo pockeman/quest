@@ -23,7 +23,7 @@ id;action|action|...
 129;goto|menu text 30016
 130;goto|heropos 15 3|scene 0006
 131;ifflag21>scene 0009
-133;menu text 30018
+133;goto|menu text 30018
 
 
 
