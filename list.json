@@ -23,21 +23,21 @@
       "id": 5,
       "files": [
         "Scene/0005/bga.png",
-        "Scene/0005/info.json",
+        "Scene/0005/info.json"
       ]
     },{
       "id": 6,
       "files": [
         "Scene/0006/bga.png",
         "Scene/0006/bgb.png",
-        "Scene/0006/info.json",
+        "Scene/0006/info.json"
       ]
     },{
       "id": 7,
       "files": [
         "Scene/0007/bga.png",
         "Scene/0007/bgb.png",
-        "Scene/0007/info.json",
+        "Scene/0007/info.json"
       ]
     },{
       "id": 8,
@@ -45,6 +45,7 @@
         "Scene/0008/bga_most.png",
         "Scene/0008/bgb_most.png",
         "Scene/0008/info.json",
+        "Sprite/moth.png"
       ]
     }
   ]
