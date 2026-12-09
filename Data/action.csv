@@ -10,11 +10,14 @@ id;action|action|...
 114;goto|text 30006
 115;goto|menu text 30007
 116;goto|heropos 9 10|scene 0005
-117;goto|heropos 0 0|scene 0007
+117;goto|heropos 0 0|scene 0008
 118;goto|text 30009
 121;goto|scene 0004|heropos 16 13
 122;goto|scene 0006|heropos 6 13
-
+123;goto|menu text 30016
+124;goto|menu text 30017
+125;goto|heropos 0 0|scene 0004
+126;goto|heropos 0 0|scene 0008
 
 
 10000;menu text 30000
