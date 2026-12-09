@@ -1,10 +1,10 @@
 {
   "bga": {
-    "path": "bga_most.png",
+    "path": "bga.png",
     "size": 40.0
   },
   "bgb": {
-    "path": "",
+    "path": "bgb.png",
     "size": 2.5
   },
   "camera": {
