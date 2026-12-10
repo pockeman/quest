@@ -2,7 +2,7 @@ id;action|action|...
 100;goto|effect door1|scene load
 101;goto|effect door1|scene 0002
 102;goto|effect door1|scene 0003
-107;goto|text 29999
+107;goto|visible 107 1
 108;goto|menu text 30001
 110;goto|menu text 30004
 112;goto|heropos 0 0|scene 0005
