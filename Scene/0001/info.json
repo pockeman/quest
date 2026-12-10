@@ -237,7 +237,7 @@
         74,
         131
       ],
-      "visible": false
+      "visible": true
     },
     {
       "event": "",
@@ -263,7 +263,7 @@
         74,
         131
       ],
-      "visible": false
+      "visible": true
     }
   ],
   "walkmap": {
