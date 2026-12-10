@@ -34,7 +34,7 @@
     {
       "event": "",
       "flag": 1,
-      "id": -1,
+      "id": 134,
       "position": [
         0.0,
         12.209981918335,
@@ -50,17 +50,13 @@
         0.635000348091125,
         0.100000001490116
       ],
-      "sprite": "",
-      "spritesize": [
-        0,
-        0
-      ],
-      "visible": false
-    },
-    {
+      "sprite": "firetorch.png",
+      "spritesize": [182, 362],
+      "visible": true
+    },{
       "event": "",
       "flag": 1,
-      "id": -1,
+      "id": 135,
       "position": [
         0.0,
         9.81992721557617,
@@ -76,17 +72,13 @@
         0.605000376701355,
         0.100000001490116
       ],
-      "sprite": "",
-      "spritesize": [
-        0,
-        0
-      ],
-      "visible": false
-    },
-    {
+      "sprite": "firetorch",
+      "spritesize": [182,362],
+      "visible": true
+    },{
       "event": "",
       "flag": 1,
-      "id": -1,
+      "id": 136,
       "position": [
         1.0,
         12.0,
@@ -102,17 +94,13 @@
         1.45999956130981,
         0.100000001490116
       ],
-      "sprite": "",
-      "spritesize": [
-        0,
-        0
-      ],
-      "visible": false
-    },
-    {
+      "sprite": "guard1.png",
+      "spritesize": [512,512],
+      "visible": true
+    }, {
       "event": "",
       "flag": 1,
-      "id": -1,
+      "id": 138,
       "position": [
         2.0,
         11.0,
@@ -129,16 +117,12 @@
         0.100000001490116
       ],
       "sprite": "",
-      "spritesize": [
-        0,
-        0
-      ],
-      "visible": false
-    },
-    {
+      "spritesize": [ 0,0],
+      "visible": true
+    }, {
       "event": "",
       "flag": 1,
-      "id": -1,
+      "id": 139,
       "position": [
         0.0,
         10.6999931335449,
@@ -159,12 +143,12 @@
         0,
         0
       ],
-      "visible": false
+      "visible": true
     },
     {
       "event": "",
       "flag": 1,
-      "id": -1,
+      "id": 140,
       "position": [
         1.0,
         6.11002540588379,
@@ -185,12 +169,11 @@
         0,
         0
       ],
-      "visible": false
-    },
-    {
+      "visible": true
+    }, {
       "event": "",
       "flag": 1,
-      "id": -1,
+      "id": 141,
       "position": [
         9.0,
         11.1700038909912,
@@ -211,12 +194,11 @@
         0,
         0
       ],
-      "visible": false
-    },
-    {
+      "visible": true
+    }, {
       "event": "",
       "flag": 1,
-      "id": -1,
+      "id": 142,
       "position": [
         0.0,
         -0.539999783039093,
@@ -237,7 +219,7 @@
         0,
         0
       ],
-      "visible": false
+      "visible": true
     }
   ],
   "walkmap": {
