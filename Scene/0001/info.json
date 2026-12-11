@@ -263,7 +263,8 @@
         64,
         123
       ],
-      "visible": true
+      "visible": true,
+      "spriteloop": false
     }
   ],
   "walkmap": {
