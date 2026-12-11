@@ -234,8 +234,8 @@
       ],
       "sprite": "latern.png",
       "spritesize": [
-        74,
-        131
+        64,
+        123
       ],
       "visible": true
     },
@@ -260,8 +260,8 @@
       ],
       "sprite": "latern.png",
       "spritesize": [
-        74,
-        131
+        64,
+        123
       ],
       "visible": true
     }
