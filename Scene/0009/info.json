@@ -95,7 +95,7 @@
         0.100000001490116
       ],
       "sprite": "guard1.png",
-      "spritesize": [512,512],
+      "spritesize": [496,512],
       "visible": true
     }, {
       "event": "",
