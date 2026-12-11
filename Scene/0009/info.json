@@ -112,7 +112,7 @@
         512,
         496
       ],
-      "spritespeed": 8,
+      "spritespeed": 6,
       "visible": true
     },
     {
@@ -280,7 +280,7 @@
         312,
         290
       ],
-      "spritespeed": 10,
+      "spritespeed": 6,
       "visible": false
     }
   ],
