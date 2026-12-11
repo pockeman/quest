@@ -24,7 +24,7 @@ id;action|action|...
 130;goto|heropos 15 3|scene 0006
 131;goto|ifflag 21:scene 0009|ifnoflag 21:flag 20 1|ifnoflag 21:menu text 30020
 133;goto|menu text 30018
-136;goto|ifflag 22:visible 136 0|ifflag 22:visible 137 1;menu text 30021
+136;goto|ifflag 22:visible 136 0|ifflag 22:visible 137 1;flag 22 1|menu text 30021
 
 
 10000;menu text 30000
