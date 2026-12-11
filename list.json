@@ -58,6 +58,17 @@
         "Sprite/guard1.png",
         "Sprite/guard2.png"
       ]
+    },{
+      "id": 10,
+      "files": [
+        "Scene/0010/bga.png",
+        "Scene/0010/bgb.png",
+        "Scene/0010/info.json",
+        "Sprite/latern_moth.png",
+        "Sprite/firetorch.png",
+        "Sprite/guard1.png",
+        "Sprite/guard2.png"
+      ]
     }
   ]
 }
