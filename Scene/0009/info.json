@@ -51,7 +51,7 @@
         0.100000001490116
       ],
       "sprite": "firetorch.png",
-      "spritesize": [181, 362],
+      "spritesize": [60, 119],
       "visible": true
     },{
       "event": "",
@@ -73,7 +73,7 @@
         0.100000001490116
       ],
       "sprite": "firetorch",
-      "spritesize": [181,362],
+      "spritesize": [60 ,119],
       "visible": true
     },{
       "event": "",
